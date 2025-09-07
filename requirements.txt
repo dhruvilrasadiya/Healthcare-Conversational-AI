@@ -1,0 +1,17 @@
+streamlit
+httpx
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+python-dotenv
+requests
+tqdm
+python-docx
+docx2txt
+pdfplumber
+PyPDF2
+langchain
+langchain-community
+pinecone
+ollama

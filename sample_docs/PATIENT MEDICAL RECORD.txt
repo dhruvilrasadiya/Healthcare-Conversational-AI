@@ -1,0 +1,87 @@
+PATIENT MEDICAL RECORD
+
+Patient Information:
+Name: Johnathan R. Smith
+Date of Birth: March 15, 1978
+Medical Record Number: MRN-4892-7531
+Date of Visit: October 15, 2023
+Primary Care Physician: Dr. Emily Chen, MD
+
+Chief Complaint:
+Patient presents for follow-up appointment regarding hypertension management and recent abnormal lab results.
+
+Vital Signs:
+Blood Pressure: 148/92 mmHg (elevated)
+Heart Rate: 78 bpm
+Temperature: 98.6°F
+Respiratory Rate: 16 breaths/min
+Oxygen Saturation: 98% on room air
+
+Current Medications:
+1. Lisinopril 10mg - once daily for hypertension
+2. Atorvastatin 20mg - once daily for cholesterol management
+3. Metformin 500mg - twice daily for type 2 diabetes
+4. Aspirin 81mg - once daily for cardiovascular protection
+
+Drug Allergies:
+- Penicillin (causes hives and respiratory distress)
+- Sulfa drugs (causes severe rash)
+- No known food allergies
+
+Laboratory Results (October 10, 2023):
+- Hemoglobin A1c: 7.2% (elevated)
+- Fasting Blood Glucose: 145 mg/dL
+- Total Cholesterol: 210 mg/dL
+- LDL: 130 mg/dL (elevated)
+- HDL: 45 mg/dL
+- Triglycerides: 180 mg/dL
+- Serum Creatinine: 1.1 mg/dL
+- ALT: 35 U/L
+- AST: 28 U/L
+
+Key Findings:
+1. Poorly controlled type 2 diabetes with elevated HbA1c
+2. Hypertension not at target goal
+3. Elevated LDL cholesterol requiring continued statin therapy
+4. Mildly elevated triglycerides
+
+Assessment:
+1. Type 2 diabetes mellitus - suboptimal control
+2. Essential hypertension - uncontrolled
+3. Hyperlipidemia - improved but requires continued treatment
+4. Obesity (BMI 31.2)
+
+Plan:
+1. Increase Lisinopril to 20mg daily for better blood pressure control
+2. Add Glipizide 5mg daily to improve glycemic control
+3. Continue Atorvastatin 20mg daily
+4. Continue Metformin 500mg twice daily
+5. Continue Aspirin 81mg daily
+6. Dietary consultation for diabetic diet and sodium restriction
+7. Home blood pressure monitoring twice daily
+8. Blood glucose monitoring fasting and before dinner
+9. Return to clinic in 4 weeks for follow-up
+10. Repeat labs in 3 months: HbA1c, comprehensive metabolic panel, lipid panel
+
+Follow-up Care Recommendations:
+- Schedule appointment with nutritionist for medical nutrition therapy
+- Enroll in diabetes education program
+- Regular foot examinations due to diabetes
+- Annual eye examination for diabetic retinopathy screening
+- Dental cleaning every 6 months
+- Weight loss goal: 10% of current body weight (22 lbs) over 6 months
+- Exercise recommendation: 30 minutes moderate activity 5 days per week
+
+Patient Education:
+- Discussed importance of medication adherence
+- Reviewed signs and symptoms of hypoglycemia
+- Provided blood pressure log sheet
+- Demonstrated proper blood glucose monitoring technique
+- Discussed sick day management for diabetes
+
+Next Appointment: November 12, 2023 at 10:00 AM
+
+This document was electronically signed by:
+Dr. Emily Chen, MD
+Board Certified Internal Medicine
+Signature Date: October 15, 2023

@@ -1,0 +1,10 @@
+Patient Name: [ANON]
+Age: 52
+Admission Date: 2024-04-10
+Discharge Date: 2024-04-15
+
+Diagnosis: Acute exacerbation of COPD.
+Medications on discharge: Salbutamol inhaler PRN, Tiotropium once daily, Prednisolone 20 mg for 5 days.
+Follow up: Pulmonary clinic in 2 weeks.
+
+Allergies: No known drug allergies.
